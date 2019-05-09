@@ -13,3 +13,5 @@ B. Betz and M. Gyulassy, JHEP 1408, 090 (2014) Erratum: [JHEP 1410, 043 (2014)] 
 **mckln** H.-J. Drescher and Y. Nara, Phys. Rev. C 75, 034905 (2007) doi:10.1103/PhysRevC.75.034905 [nucl-th/0611017].
 
 **v-USPhydro** J. Noronha-Hostler et al, Phys. Rev. C88, 044916 (2013); Phys. Rev. C90, 034907 (2014)
+
+We make predictions for the RAA, multiparticle cumulants, and symmetric cummulants.
